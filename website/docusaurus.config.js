@@ -44,6 +44,7 @@ module.exports = {
     "A Product and Engineering Manager passionate about solving meaningful problems at scale.",
   url: "https://digipie.github.io",
   baseUrl: "/kaya-folio/",
+  noIndex: true,
   onBrokenLinks: "throw",
   favicon: "img/logo.png",
   organizationName: "digipie",
