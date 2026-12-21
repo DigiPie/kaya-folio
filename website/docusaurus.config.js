@@ -42,8 +42,8 @@ module.exports = {
   title: "Evan Tay",
   tagline:
     "A Product and Engineering Manager passionate about solving meaningful problems at scale.",
-  url: "https://evantay.com",
-  baseUrl: "/",
+  url: "https://digipie.github.io",
+  baseUrl: "/kaya-folio/",
   onBrokenLinks: "throw",
   favicon: "img/logo.png",
   organizationName: "digipie",
