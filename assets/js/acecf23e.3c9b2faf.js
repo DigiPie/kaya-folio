@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkevantay_com=self.webpackChunkevantay_com||[]).push([[1903],{1912:a=>{a.exports=JSON.parse('{"blogBasePath":"/kaya-folio/blog","blogTitle":"Blog","authorsListPath":"/kaya-folio/blog/authors"}')}}]);
