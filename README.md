@@ -1,3 +1,6 @@
+> [!NOTE]
+> This project is deprecated and archived. My portfolio now lives at [evantay.com](https://evantay.com). This old site stays online at [digipie.github.io/kaya-folio](https://digipie.github.io/kaya-folio/).
+
 <h1 align="center">
   KayaFolio
 </h1>
